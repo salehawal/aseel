@@ -12,7 +12,7 @@
 
 ## Start here
 
-Paste this into Claude Code, Codex, or any coding agent that can fetch a URL:
+Paste this into Pi, Claude Code, Codex, or any coding agent that can fetch a URL:
 
 ```
 Fetch https://raw.githubusercontent.com/salehawal/aseel/main/prompt.md and follow the instructions in it.
